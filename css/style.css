@@ -712,6 +712,10 @@ body { background: var(--fundo); color: var(--tinta); }
 .entrada-base {
   position: absolute; left: 4vw; right: 4vw; bottom: clamp(20px, 4vh, 40px); z-index: 3;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  /* promove camada própria: sem isso, o Chrome às vezes desenha o título
+     animado (.entrada-palavra, que ganha camada por causa do parallax
+     de rolagem) por cima do status mesmo com z-index menor */
+  transform: translateZ(0);
 }
 .entrada-frase { margin: 0; font: 700 clamp(28px, 3vw, 48px)/1 var(--titulo); text-transform: uppercase; }
 @media (max-width: 899px) {
