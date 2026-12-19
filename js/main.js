@@ -90,6 +90,12 @@
     lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1 });
     if (temGsap) {
       lenis.on('scroll', ScrollTrigger.update);
+      // Perto do topo, força o parallax do título/lanche de volta ao estado inicial:
+      // o scrub do ScrollTrigger às vezes some de sincronia com o Lenis e deixa um
+      // deslocamento residual que cobre o status (badge "Fechado/Aberto...").
+      lenis.on('scroll', ({ scroll }) => {
+        if (scroll < 2) gsap.set('.entrada-palavra, .entrada-lanche', { clearProps: 'transform' });
+      });
       gsap.ticker.add((t) => lenis.raf(t * 1000));
       gsap.ticker.lagSmoothing(0);
     } else {
