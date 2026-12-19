@@ -355,6 +355,14 @@
     });
   }
 
+  // Ao voltar pelo histórico (bfcache), a página não recarrega e a animação de
+  // entrada não roda de novo — limpa os estilos que o GSAP aplicou para não
+  // deixar os elementos presos num quadro intermediário (ex.: status cortado).
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted || !temGsap) return;
+    gsap.set('.entrada-palavra, .entrada-lanche-img, .entrada-sombra, .entrada-base > *', { clearProps: 'all' });
+  });
+
   // Entrada: o lanche cai e assenta com peso (1 vez), segue o mouse de leve no PC
   // e desce no scroll rumo à jornada. Quem pediu menos movimento vê tudo parado.
   if (document.querySelector('.entrada')) {
