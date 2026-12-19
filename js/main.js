@@ -90,11 +90,19 @@
     lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1 });
     if (temGsap) {
       lenis.on('scroll', ScrollTrigger.update);
-      // Perto do topo, força o parallax do título/lanche de volta ao estado inicial:
-      // o scrub do ScrollTrigger às vezes some de sincronia com o Lenis e deixa um
-      // deslocamento residual que cobre o status (badge "Fechado/Aberto...").
+      // Quando a rolagem PARA perto do topo, força o parallax do título/lanche de
+      // volta ao estado inicial: o scrub do ScrollTrigger às vezes some de sincronia
+      // com o Lenis e deixa um deslocamento residual que cobre o status. Só limpa
+      // depois que a rolagem fica parada (debounce) para não brigar com a animação
+      // em andamento enquanto o usuário ainda está rolando.
+      let idTopoParado;
       lenis.on('scroll', ({ scroll }) => {
-        if (scroll < 2) gsap.set('.entrada-palavra, .entrada-lanche', { clearProps: 'transform' });
+        clearTimeout(idTopoParado);
+        if (scroll < 2) {
+          idTopoParado = setTimeout(() => {
+            if (lenis.animatedScroll < 2) gsap.set('.entrada-palavra, .entrada-lanche', { clearProps: 'transform' });
+          }, 120);
+        }
       });
       gsap.ticker.add((t) => lenis.raf(t * 1000));
       gsap.ticker.lagSmoothing(0);
