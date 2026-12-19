@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanches · Boss Smash Burger, Mauá</title>
+  <meta name="description" content="Todos os smash burgers e combos da Boss Smash Burger, na Vila Assis Brasil, em Mauá. Peça pelo cardápio online.">
+  <meta name="theme-color" content="#151210">
+  <meta name="color-scheme" content="dark light">
+  <script src="js/tema-inicial.js"></script>
+  <!-- TODO: trocar pelo domínio definitivo -->
+  <link rel="canonical" href="https://bosssmashburger.vercel.app/lanches.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Boss Smash Burger">
+  <meta property="og:title" content="Lanches · Boss Smash Burger">
+  <meta property="og:description" content="Smash burgers e combos para dividir. Peça pelo cardápio online.">
+  <meta property="og:url" content="https://bosssmashburger.vercel.app/lanches.html">
+  <meta property="og:image" content="https://bosssmashburger.vercel.app/assets/logo/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preload" href="fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="no-js" data-pagina="lanches">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="topo" id="topo">
+    <div class="wrap topo-in">
+      <a class="topo-logo" href="index.html" aria-label="Boss Smash Burger, voltar ao início">
+        <img class="so-escuro" src="assets/logo/logo-creme.svg" alt="" width="64" height="59">
+        <img class="so-claro" src="assets/logo/logo.svg" alt="" width="64" height="59">
+      </a>
+      <nav class="topo-nav" aria-label="Principal">
+        <a href="lanches.html" aria-current="page">Lanches</a>
+        <a href="index.html#galeria">Galeria</a>
+        <a href="index.html#onde">Onde estamos</a>
+      </nav>
+      <div class="topo-acoes">
+        <button class="icone-link tema-btn" id="tema-btn" type="button" aria-pressed="false" aria-label="Usar tema claro">
+          <svg class="ico so-escuro" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <svg class="ico so-claro" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="icone-link" data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Boss Smash Burger (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a class="btn btn-claro magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu do celular -->
+  <div class="menu-mobile" id="menu-mobile" hidden>
+    <nav class="wrap menu-mobile-in" aria-label="Menu">
+      <ul>
+        <li><a href="lanches.html" aria-current="page">Lanches</a></li>
+        <li><a href="index.html#galeria">Galeria</a></li>
+        <li><a href="index.html#onde">Onde estamos</a></li>
+        <li><a data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+      <div class="menu-mobile-pe">
+        <a class="btn btn-claro" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+        <p class="status" data-status><span class="status-ponto" aria-hidden="true"></span><span data-status-texto>Horário</span></p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="conteudo">
+    <section class="t-creme" aria-labelledby="pagina-titulo">
+      <div class="wrap pagina-topo">
+        <p class="rotulo">Cardápio</p>
+        <h1 id="pagina-titulo" class="titulo-secao" data-linhas>Todos os lanches da Boss.</h1>
+        <p>Os preços e o que está disponível hoje ficam no cardápio online. Escolha aqui e finalize por lá.</p>
+        <div class="secao-pe">
+          <a class="btn btn-escuro btn-lg magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Ver cardápio completo</a>
+        </div>
+      </div>
+      <div class="wrap">
+        <h2 class="vitrine-titulo">Smash burgers</h2>
+        <div class="vitrine" id="vitrine-lanches" aria-live="polite"><p class="lista-carregando">Carregando lanches…</p></div>
+        <h2 class="vitrine-titulo">Combos para dividir</h2>
+        <div class="vitrine" id="vitrine-combos"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 8. RODAPÉ ================= -->
+  <footer class="rodape t-escuro">
+    <div class="wrap rodape-grid">
+      <div class="rodape-marca">
+        <img src="assets/logo/logo-creme.svg" alt="Boss Smashburger" width="120" height="111" loading="lazy">
+        <a class="btn btn-claro magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+      </div>
+      <nav class="rodape-col" aria-label="Rodapé">
+        <p class="rotulo">Site</p>
+        <a href="lanches.html">Lanches</a>
+        <a href="index.html#galeria">Galeria</a>
+        <a href="index.html#onde">Onde estamos</a>
+      </nav>
+      <div class="rodape-col">
+        <p class="rotulo">Contato</p>
+        <a class="rodape-social" data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @bosssmashburgeer (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+          <span data-instagram-usuario>@bosssmashburgeer</span>
+        </a>
+        <a class="rodape-social" data-link="whatsapp" href="https://wa.me/5511930024742" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (11) 93002-4742 (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.5.5-2.6 0-1.6-.7-3-2.1-3.7-3.7-.5-1.1-.3-2 0-2.6z" fill="currentColor"/></svg>
+          (11) 93002-4742
+        </a>
+      </div>
+      <div class="rodape-col">
+        <p class="rotulo">Endereço</p>
+        <p>R. José Delpoio, 439<br>Vila Assis Brasil, Mauá – SP</p>
+        <p class="rodape-horario" data-horario-resumo>18h à meia-noite · fechado às quartas</p>
+      </div>
+    </div>
+    <div class="wrap rodape-base">
+      <p>© 2026 Boss Smash Burger</p>
+      <a href="#conteudo" class="link-topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="data/lanches.js" defer></script>
+  <script src="js/horario.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/lanches.js" defer></script>
+</body>
+</html>

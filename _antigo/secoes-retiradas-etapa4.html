@@ -1,0 +1,91 @@
+<!-- Partes do index.html retiradas na Etapa 4 (guardadas, não apagadas) -->
+
+    <section class="casa t-creme" id="casa" aria-labelledby="casa-titulo">
+      <div class="wrap casa-grid">
+        <div class="casa-texto">
+          <p class="rotulo">A Casa</p>
+          <h2 id="casa-titulo" class="titulo-secao" data-linhas>Uma chapa quente e um bairro com fome.</h2>
+          <!-- TODO (revisar com o dono): história da Boss. Ano de abertura, quem começou, por que smash, por que Mauá. -->
+          <p class="casa-lead">A Boss é uma hamburgueria de bairro na Vila Assis Brasil, em Mauá, com o cardápio montado em volta do smash burger: carne fina, chapa quente, cheddar e brioche.</p>
+
+          <!-- TODO (revisar com o dono): os passos abaixo descrevem o processo; confirmar cada um. -->
+          <ol class="passos" id="passos" aria-label="Do jeito Boss, passo a passo">
+            <li class="passo is-ativo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco" aria-current="step">
+                <span class="passo-n num">01</span><span class="passo-titulo">Amassada na chapa</span>
+              </button>
+              <div class="passo-corpo"><p>A bola de carne vai para a chapa bem quente e é prensada até ficar fina. É daí que vem o nome: smash.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">02</span><span class="passo-titulo">Crosta na borda</span>
+              </button>
+              <div class="passo-corpo"><p>O contato direto com o ferro forma uma crosta escura e crocante e deixa o miolo suculento. Por isso a carne vem em dobro ou em triplo.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">03</span><span class="passo-titulo">Cheddar ainda na chapa</span>
+              </button>
+              <div class="passo-corpo"><p>O cheddar entra com a carne no fogo, para derreter por cima e escorrer pela borda.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">04</span><span class="passo-titulo">Montado na hora</span>
+              </button>
+              <div class="passo-corpo"><p>Brioche selado no mesmo ferro, montagem na hora do pedido e direto para a sacola: delivery em 20 a 45 minutos ou retirada no balcão.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="passos-palco revela-img" id="passos-palco" aria-live="polite">
+          <figure class="passo-midia is-on">
+            <video src="assets/video/catupybacon-prensa.mp4" poster="assets/video/catupybacon-prensa-poster.webp"
+                   muted loop playsinline preload="none" width="464" height="832"
+                   aria-label="Vídeo: o lanche sendo prensado e o catupiry escorrendo pela lateral"></video>
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/boss-crispy-supreme-800.webp" srcset="assets/fotos/boss-crispy-supreme-800.webp 800w, assets/fotos/boss-crispy-supreme.webp 1024w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="1200" loading="lazy" decoding="async"
+                 alt="Smash triplo com a borda escura e crocante e cheddar escorrendo">
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/bandeja-cheddar-bacon-800.webp" srcset="assets/fotos/bandeja-cheddar-bacon-800.webp 800w, assets/fotos/bandeja-cheddar-bacon.webp 1280w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="640" loading="lazy" decoding="async"
+                 alt="Cheddar derretido cobrindo o lanche e a batata, com bacon por cima">
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/boss-supremo-na-mao-800.webp" srcset="assets/fotos/boss-supremo-na-mao-800.webp 800w, assets/fotos/boss-supremo-na-mao.webp 1086w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="1067" loading="lazy" decoding="async"
+                 alt="Boss Supremo montado: brioche, dois smashes, cheddar, bacon, cebola roxa, tomate e alface">
+          </figure>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="combos t-creme" id="combos" aria-labelledby="combos-titulo">
+      <div class="wrap">
+        <div class="secao-cabeca">
+          <div>
+            <p class="rotulo">Combos para dividir</p>
+            <h2 id="combos-titulo" class="titulo-secao" data-linhas>Pra pedir junto e não brigar pela batata.</h2>
+          </div>
+        </div>
+        <div class="combos-lista" id="combos-lista"></div>
+        <div class="secao-pe">
+          <a class="btn btn-escuro btn-lg magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Pedir no cardápio</a>
+        </div>
+      </div>
+    </section>
+
+          <figure class="g-item g-alto"><img src="assets/fotos/boss-supremo-camadas-800.webp" srcset="assets/fotos/boss-supremo-camadas-800.webp 800w, assets/fotos/boss-supremo-camadas.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw" width="1200" height="1600" loading="lazy" alt="Smash duplo com bacon, cebola roxa, tomate e alface segurado na mão"></figure>
+ 
+
+          <figure class="onde-fachada revela-img">
+            <img src="assets/fotos/fachada-boss-noite-800.webp" srcset="assets/fotos/fachada-boss-noite-800.webp 800w, assets/fotos/fachada-boss-noite.webp 900w" sizes="(min-width: 900px) 18vw, 40vw" width="900" height="1600" loading="lazy" alt="Fachada da Boss à noite, com o letreiro iluminado e o salão ao fundo">
+          </figure>
+ 

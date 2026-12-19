@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boss Smash Burger · Smash burger em Mauá</title>
+  <meta name="description" content="Hamburgueria de smash burger na Vila Assis Brasil, em Mauá. Carne prensada na chapa, cheddar e brioche. Delivery de 20 a 45 min e retirada no local.">
+  <meta name="theme-color" content="#151210">
+  <meta name="color-scheme" content="dark light">
+  <!-- TODO: trocar pelo domínio definitivo (URLs absolutas do Open Graph e do schema) -->
+  <link rel="canonical" href="https://bosssmashburger.vercel.app/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Boss Smash Burger">
+  <meta property="og:title" content="Boss Smash Burger · Smash burger em Mauá">
+  <meta property="og:description" content="Carne prensada na chapa, cheddar e brioche. Delivery e retirada na Vila Assis Brasil, Mauá.">
+  <meta property="og:url" content="https://bosssmashburger.vercel.app/">
+  <meta property="og:image" content="https://bosssmashburger.vercel.app/assets/logo/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo da Boss Smashburger sobre a foto de dois smashes com cheddar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preload" href="fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/fotos/double-cheddar-sacola-boss.webp" imagesrcset="assets/fotos/double-cheddar-sacola-boss-800.webp 800w, assets/fotos/double-cheddar-sacola-boss.webp 1312w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Boss Smash Burger",
+    "url": "https://bosssmashburger.vercel.app/",
+    "image": "https://bosssmashburger.vercel.app/assets/logo/og-image.jpg",
+    "logo": "https://bosssmashburger.vercel.app/assets/logo/icon-512.png",
+    "telephone": "+55 11 93002-4742",
+    "servesCuisine": "Hambúrguer",
+    "priceRange": "$$",
+    "menu": "https://cardapiodigitalbosssmashburgeer.ola.click/products",
+    "hasMenu": "https://cardapiodigitalbosssmashburgeer.ola.click/products",
+    "acceptsReservations": false,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. José Delpoio, 439",
+      "addressLocality": "Mauá",
+      "addressRegion": "SP",
+      "postalCode": "09370-760",
+      "addressCountry": "BR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -23.6801376, "longitude": -46.4673031 },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "18:00",
+        "closes": "23:59"
+      }
+    ],
+    "sameAs": ["https://www.instagram.com/bosssmashburgeer/"]
+  }
+  </script>
+</head>
+<body class="no-js">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="topo" id="topo">
+    <div class="wrap topo-in">
+      <a class="topo-logo" href="#inicio" aria-label="Boss Smash Burger, voltar ao início">
+        <img src="assets/logo/logo-creme.svg" alt="" width="64" height="59">
+      </a>
+      <nav class="topo-nav" aria-label="Principal">
+        <a href="#casa">A Casa</a>
+        <a href="#lanches">Lanches</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#onde">Onde estamos</a>
+      </nav>
+      <div class="topo-acoes">
+        <a class="icone-link" data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Boss Smash Burger (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a class="btn btn-claro magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu do celular -->
+  <div class="menu-mobile" id="menu-mobile" hidden>
+    <nav class="wrap menu-mobile-in" aria-label="Menu">
+      <ul>
+        <li><a href="#casa">A Casa</a></li>
+        <li><a href="#lanches">Lanches</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#onde">Onde estamos</a></li>
+        <li><a data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+      <div class="menu-mobile-pe">
+        <a class="btn btn-claro" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+        <p class="status" data-status><span class="status-ponto" aria-hidden="true"></span><span data-status-texto>Horário</span></p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="conteudo">
+    <!-- ================= 1. HERO ================= -->
+    <section class="hero t-escuro" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero-foto" data-parallax-hero>
+        <img src="assets/fotos/double-cheddar-sacola-boss.webp"
+             srcset="assets/fotos/double-cheddar-sacola-boss-800.webp 800w, assets/fotos/double-cheddar-sacola-boss.webp 1312w"
+             sizes="100vw" width="1312" height="1199" fetchpriority="high"
+             alt="Dois smashes duplos com cheddar escorrendo, na frente da sacola kraft da Boss">
+      </div>
+      <div class="wrap hero-in">
+        <p class="status" data-status><span class="status-ponto" aria-hidden="true"></span><span data-status-texto>Confira o horário</span></p>
+        <h1 id="hero-titulo" class="hero-titulo" data-linhas>Smash prensado na hora, na Vila Assis Brasil.</h1>
+        <p class="hero-sub">Carne amassada na chapa quente até a borda ficar crocante, cheddar derretendo e brioche selado. Delivery ou retirada em Mauá.</p>
+        <div class="hero-cta">
+          <a class="btn btn-claro btn-lg magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+          <a class="link-seta" href="#casa">Conheça a casa</a>
+        </div>
+      </div>
+      <img class="hero-selo" id="hero-selo" src="assets/logo/logo-creme.svg" alt="" width="180" height="167" aria-hidden="true">
+    </section>
+
+    <!-- ================= 2. MONTE O BOSS: JORNADA DO LANCHE ================= -->
+    <!-- Antigo (camadas caindo) guardado em js/backup/burger-camadas.js. Textos e imagens em js/config.js > jornada -->
+    <section class="jornada t-creme" id="monte" aria-labelledby="jornada-titulo">
+      <div class="jornada-pin">
+        <h2 id="jornada-titulo" class="so-leitor">Monte o Boss: a jornada do lanche</h2>
+        <canvas class="jornada-canvas" id="jornada-canvas" aria-hidden="true"></canvas>
+        <div class="jornada-textos">
+          <img class="jornada-carimbo" src="assets/logo/logo.svg" alt="" width="96" height="89" aria-hidden="true">
+          <ol class="jornada-cenas" id="jornada-cenas"></ol>
+          <div class="jornada-fim" id="jornada-fim">
+            <a class="btn btn-escuro magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça o seu</a>
+            <a class="link-seta" href="#lanches">O cardápio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. A CASA ================= -->
+    <!-- filtro de "carimbo gasto" usado nos selos de serviço -->
+    <svg width="0" height="0" class="svg-defs" aria-hidden="true" focusable="false"><defs><filter id="desgaste"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs></svg>
+
+    <section class="casa t-kraft" id="casa" aria-labelledby="casa-titulo">
+      <div class="wrap casa-grid">
+        <div class="casa-texto">
+          <p class="rotulo">A Casa</p>
+          <h2 id="casa-titulo" class="titulo-secao" data-linhas>Uma chapa quente e um bairro com fome.</h2>
+          <!-- TODO (revisar com o dono): história da Boss. Ano de abertura, quem começou, por que smash, por que Mauá. -->
+          <p class="casa-lead">A Boss é uma hamburgueria de bairro na Vila Assis Brasil, em Mauá, com o cardápio montado em volta do smash burger: carne fina, chapa quente, cheddar e brioche.</p>
+
+          <!-- TODO (revisar com o dono): os passos abaixo descrevem o processo; confirmar cada um. -->
+          <ol class="passos" id="passos" aria-label="Do jeito Boss, passo a passo">
+            <li class="passo is-ativo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco" aria-current="step">
+                <span class="passo-n num">01</span><span class="passo-titulo">Amassada na chapa</span>
+              </button>
+              <div class="passo-corpo"><p>A bola de carne vai para a chapa bem quente e é prensada até ficar fina. É daí que vem o nome: smash.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">02</span><span class="passo-titulo">Crosta na borda</span>
+              </button>
+              <div class="passo-corpo"><p>O contato direto com o ferro forma uma crosta escura e crocante e deixa o miolo suculento. Por isso a carne vem em dobro ou em triplo.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">03</span><span class="passo-titulo">Cheddar ainda na chapa</span>
+              </button>
+              <div class="passo-corpo"><p>O cheddar entra com a carne no fogo, para derreter por cima e escorrer pela borda.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+            <li class="passo">
+              <button class="passo-botao" type="button" aria-controls="passos-palco">
+                <span class="passo-n num">04</span><span class="passo-titulo">Montado na hora</span>
+              </button>
+              <div class="passo-corpo"><p>Brioche selado no mesmo ferro, montagem na hora do pedido e direto para a sacola: delivery em 20 a 45 minutos ou retirada no balcão.</p></div>
+              <span class="passo-barra" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="passos-palco revela-img" id="passos-palco" aria-live="polite">
+          <figure class="passo-midia is-on">
+            <video src="assets/video/catupybacon-prensa.mp4" poster="assets/video/catupybacon-prensa-poster.webp"
+                   muted loop playsinline preload="none" width="464" height="832"
+                   aria-label="Vídeo: o lanche sendo prensado e o catupiry escorrendo pela lateral"></video>
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/boss-crispy-supreme-800.webp" srcset="assets/fotos/boss-crispy-supreme-800.webp 800w, assets/fotos/boss-crispy-supreme.webp 1024w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="1200" loading="lazy" decoding="async"
+                 alt="Smash triplo com a borda escura e crocante e cheddar escorrendo">
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/bandeja-cheddar-bacon-800.webp" srcset="assets/fotos/bandeja-cheddar-bacon-800.webp 800w, assets/fotos/bandeja-cheddar-bacon.webp 1280w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="640" loading="lazy" decoding="async"
+                 alt="Cheddar derretido cobrindo o lanche e a batata, com bacon por cima">
+          </figure>
+          <figure class="passo-midia">
+            <img src="assets/fotos/boss-supremo-na-mao-800.webp" srcset="assets/fotos/boss-supremo-na-mao-800.webp 800w, assets/fotos/boss-supremo-na-mao.webp 1086w"
+                 sizes="(min-width: 900px) 40vw, 100vw" width="800" height="1067" loading="lazy" decoding="async"
+                 alt="Boss Supremo montado: brioche, dois smashes, cheddar, bacon, cebola roxa, tomate e alface">
+          </figure>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================= 4. LANCHES ================= -->
+    <section class="lanches t-escuro rasgo-topo" id="lanches" aria-labelledby="lanches-titulo">
+      <div class="wrap">
+        <div class="secao-cabeca">
+          <div>
+            <p class="rotulo">Lanches</p>
+            <h2 id="lanches-titulo" class="titulo-secao" data-linhas>Os que mais saem da chapa.</h2>
+          </div>
+          <a class="link-seta" href="lanches.html">Ver todos os lanches</a>
+        </div>
+        <div class="lanches-grid">
+          <!-- as fotos entram por js/lanches.js -->
+          <figure class="lanches-vitrine" id="lanches-vitrine" aria-hidden="true">
+            <figcaption class="lanches-vitrine-nome"></figcaption>
+          </figure>
+          <div class="lista-coluna">
+            <div class="lista-janela">
+              <ul class="lista-lanches" id="lista-lanches" data-lanches="destaques">
+                <li class="lista-carregando">Carregando lanches…</li>
+              </ul>
+            </div>
+            <div class="secao-pe">
+              <a class="btn btn-claro btn-lg magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Ver cardápio completo</a>
+              <p class="nota">Preços e disponibilidade no cardápio online.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. COMBOS ================= -->
+    <section class="combos t-kraft rasgo-topo" id="combos" aria-labelledby="combos-titulo">
+      <div class="wrap">
+        <div class="secao-cabeca">
+          <div>
+            <p class="rotulo">Combos para dividir</p>
+            <h2 id="combos-titulo" class="titulo-secao" data-linhas>Pra pedir junto e não brigar pela batata.</h2>
+          </div>
+        </div>
+        <div class="combos-lista" id="combos-lista"></div>
+        <div class="secao-pe">
+          <a class="btn btn-escuro btn-lg magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Pedir no cardápio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. GALERIA ================= -->
+    <section class="galeria t-escuro rasgo-topo" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="galeria-pin">
+        <div class="wrap galeria-cabeca">
+          <p class="rotulo">Galeria</p>
+          <h2 id="galeria-titulo" class="titulo-secao">Do balcão.</h2>
+        </div>
+        <div class="galeria-trilho" id="galeria-trilho" tabindex="0" aria-label="Fotos dos lanches, role para o lado">
+          <figure class="g-item g-alto"><img src="assets/fotos/cebola-crispy-tabua-800.webp" srcset="assets/fotos/cebola-crispy-tabua-800.webp 800w, assets/fotos/cebola-crispy-tabua.webp 1280w" sizes="(min-width: 900px) 30vw, 75vw" width="1280" height="1600" loading="lazy" alt="Smash alto com cebola crispy por cima, sobre tábua com batata"></figure>
+          <figure class="g-item g-largo"><img src="assets/fotos/bacon-cebola-crispy-mao-800.webp" srcset="assets/fotos/bacon-cebola-crispy-mao-800.webp 800w, assets/fotos/bacon-cebola-crispy-mao.webp 1086w" sizes="(min-width: 900px) 40vw, 85vw" width="1086" height="831" loading="lazy" alt="Lanche mordido com bacon, cheddar e cebola crispy segurado na mão"></figure>
+          <figure class="g-item g-medio"><img src="assets/fotos/catupybacon-corte-catupiry-800.webp" srcset="assets/fotos/catupybacon-corte-catupiry-800.webp 800w, assets/fotos/catupybacon-corte-catupiry.webp 1280w" sizes="(min-width: 900px) 26vw, 75vw" width="1280" height="1600" loading="lazy" alt="Catupybacon cortado ao meio mostrando o catupiry e a couve crispy"></figure>
+          <figure class="g-item g-medio"><img src="assets/fotos/papel-xadrez-batata-800.webp" srcset="assets/fotos/papel-xadrez-batata-800.webp 800w, assets/fotos/papel-xadrez-batata.webp 1200w" sizes="(min-width: 900px) 26vw, 75vw" width="1200" height="1600" loading="lazy" alt="Lanche no papel xadrez vermelho com batata frita na caixa"></figure>
+          <figure class="g-item g-medio"><img src="assets/fotos/caixa-delicias-azulejo-800.webp" srcset="assets/fotos/caixa-delicias-azulejo-800.webp 800w, assets/fotos/caixa-delicias-azulejo.webp 1200w" sizes="(min-width: 900px) 26vw, 75vw" width="1200" height="1600" loading="lazy" alt="Lanche com bacon e alface na caixa de batata, com o azulejo da loja ao fundo"></figure>
+          <figure class="g-item g-alto"><img src="assets/fotos/boss-supremo-camadas-800.webp" srcset="assets/fotos/boss-supremo-camadas-800.webp 800w, assets/fotos/boss-supremo-camadas.webp 1200w" sizes="(min-width: 900px) 30vw, 75vw" width="1200" height="1600" loading="lazy" alt="Smash duplo com bacon, cebola roxa, tomate e alface segurado na mão"></figure>
+          <div class="g-card t-kraft">
+            <p class="rotulo">Instagram</p>
+            <h3 class="g-card-titulo">Chegou, marcou.</h3>
+            <p>As fotos de quem pediu ficam nas marcações da @bosssmashburgeer.</p>
+            <a class="btn btn-escuro magnetico" data-link="marcacoes" href="https://www.instagram.com/bosssmashburgeer/tagged/" target="_blank" rel="noopener noreferrer" aria-label="Ver marcações no Instagram da Boss Smash Burger (abre em nova aba)">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+              Ver marcações no Instagram
+            </a>
+            <a class="link-seta" data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer">Seguir @bosssmashburgeer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. ONDE ESTAMOS ================= -->
+    <section class="onde t-kraft" id="onde" aria-labelledby="onde-titulo">
+      <div class="wrap onde-grid">
+        <div class="onde-info">
+          <p class="rotulo">Onde estamos</p>
+          <h2 id="onde-titulo" class="titulo-secao" data-linhas>Vila Assis Brasil, Mauá.</h2>
+          <address class="onde-endereco">
+            R. José Delpoio, 439<br>
+            Vila Assis Brasil, Mauá – SP<br>
+            CEP 09370-760
+          </address>
+          <p class="status status-escuro" data-status><span class="status-ponto" aria-hidden="true"></span><span data-status-texto>Confira o horário</span></p>
+
+          <table class="horario" aria-label="Horário de funcionamento">
+            <tbody id="horario-tabela"></tbody>
+          </table>
+
+          <ul class="selos" id="selos" aria-label="Serviços"></ul>
+
+          <div class="onde-botoes">
+            <a class="btn btn-escuro magnetico" data-link="rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.6801376,-46.4673031" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              Como chegar
+            </a>
+            <a class="btn btn-contorno magnetico" data-link="whatsapp" href="https://wa.me/5511930024742" target="_blank" rel="noopener noreferrer" aria-label="Fale com a gente pelo WhatsApp (abre em nova aba)">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.5.5-2.6 0-1.6-.7-3-2.1-3.7-3.7-.5-1.1-.3-2 0-2.6z" fill="currentColor"/></svg>
+              Fale com a gente
+            </a>
+            <a class="btn btn-contorno magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+          </div>
+        </div>
+
+        <div class="onde-mapa">
+          <div class="mapa-moldura">
+            <iframe data-mapa title="Mapa com a localização da Boss Smash Burger na R. José Delpoio, 439, Mauá"
+                    src="https://www.google.com/maps?q=-23.6801376,-46.4673031&amp;z=16&amp;hl=pt-BR&amp;output=embed"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <figure class="onde-fachada revela-img">
+            <img src="assets/fotos/fachada-boss-noite-800.webp" srcset="assets/fotos/fachada-boss-noite-800.webp 800w, assets/fotos/fachada-boss-noite.webp 900w" sizes="(min-width: 900px) 18vw, 40vw" width="900" height="1600" loading="lazy" alt="Fachada da Boss à noite, com o letreiro iluminado e o salão ao fundo">
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 8. RODAPÉ ================= -->
+  <footer class="rodape t-escuro">
+    <div class="wrap rodape-grid">
+      <div class="rodape-marca">
+        <img src="assets/logo/logo-creme.svg" alt="Boss Smashburger" width="120" height="111" loading="lazy">
+        <a class="btn btn-claro magnetico" data-link="cardapio" href="https://cardapiodigitalbosssmashburgeer.ola.click/products?utm_source=site&amp;utm_medium=botao" target="_blank" rel="noopener noreferrer">Peça agora</a>
+      </div>
+      <nav class="rodape-col" aria-label="Rodapé">
+        <p class="rotulo">Site</p>
+        <a href="#casa">A Casa</a>
+        <a href="lanches.html">Lanches</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#onde">Onde estamos</a>
+      </nav>
+      <div class="rodape-col">
+        <p class="rotulo">Contato</p>
+        <a class="rodape-social" data-link="instagram" href="https://www.instagram.com/bosssmashburgeer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @bosssmashburgeer (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+          <span data-instagram-usuario>@bosssmashburgeer</span>
+        </a>
+        <a class="rodape-social" data-link="whatsapp" href="https://wa.me/5511930024742" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (11) 93002-4742 (abre em nova aba)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.5.5-2.6 0-1.6-.7-3-2.1-3.7-3.7-.5-1.1-.3-2 0-2.6z" fill="currentColor"/></svg>
+          (11) 93002-4742
+        </a>
+      </div>
+      <div class="rodape-col">
+        <p class="rotulo">Endereço</p>
+        <p>R. José Delpoio, 439<br>Vila Assis Brasil, Mauá – SP</p>
+        <p class="rodape-horario" data-horario-resumo>18h à meia-noite · fechado às quartas</p>
+      </div>
+    </div>
+    <div class="wrap rodape-base">
+      <p>© 2026 Boss Smash Burger</p>
+      <a href="#inicio" class="link-topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="data/lanches.js" defer></script>
+  <script src="js/horario.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/lanches.js" defer></script>
+  <script src="js/jornada.js" defer></script>
+</body>
+</html>

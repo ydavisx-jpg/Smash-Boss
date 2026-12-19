@@ -1,0 +1,13 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependências e builds
+node_modules/
+.vercel/
+
+# Segredos e logs
+.env
+.env.*
+*.log
