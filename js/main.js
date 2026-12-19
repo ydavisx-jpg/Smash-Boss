@@ -90,20 +90,6 @@
     lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1 });
     if (temGsap) {
       lenis.on('scroll', ScrollTrigger.update);
-      // Quando a rolagem PARA perto do topo, força o parallax do título/lanche de
-      // volta ao estado inicial: o scrub do ScrollTrigger às vezes some de sincronia
-      // com o Lenis e deixa um deslocamento residual que cobre o status. Só limpa
-      // depois que a rolagem fica parada (debounce) para não brigar com a animação
-      // em andamento enquanto o usuário ainda está rolando.
-      let idTopoParado;
-      lenis.on('scroll', ({ scroll }) => {
-        clearTimeout(idTopoParado);
-        if (scroll < 2) {
-          idTopoParado = setTimeout(() => {
-            if (lenis.animatedScroll < 2) gsap.set('.entrada-palavra, .entrada-lanche', { clearProps: 'transform' });
-          }, 120);
-        }
-      });
       gsap.ticker.add((t) => lenis.raf(t * 1000));
       gsap.ticker.lagSmoothing(0);
     } else {
@@ -396,7 +382,10 @@
         .to(img, { scaleY: 1, scaleX: 1, duration: 0.55, ease: 'elastic.out(1, 0.45)' }, 0.97)
         .from('.entrada-base > *', { y: 16, autoAlpha: 0, duration: 0.6, stagger: 0.08 }, 0.9);
       gsap.to('.entrada-lanche', { yPercent: 30, ease: 'none', scrollTrigger: { trigger: '.entrada', start: 'top top', end: 'bottom top', scrub: true } });
-      gsap.to('.entrada-palavra', { yPercent: -12, ease: 'none', scrollTrigger: { trigger: '.entrada', start: 'top top', end: 'bottom top', scrub: true } });
+      // A palavra sobe com "y" relativo, não com "yPercent": o yPercent é da entrada (from 8), e com
+      // yPercent: -12 este tween guardava esse 8 como início, então a palavra despencava por cima do
+      // selo no 1º pixel de rolagem. "-=12%" sobe 12% de onde ela está, seja qual for a largura da tela.
+      gsap.to('.entrada-palavra', { y: '-=12%', ease: 'none', scrollTrigger: { trigger: '.entrada', start: 'top top', end: 'bottom top', scrub: true } });
       if (!pc) return;
       const mx = gsap.quickTo('.entrada-mouse', 'x', { duration: 0.8, ease: 'power3.out' });
       const my = gsap.quickTo('.entrada-mouse', 'y', { duration: 0.8, ease: 'power3.out' });
